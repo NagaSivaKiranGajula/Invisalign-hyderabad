@@ -5,18 +5,15 @@ export default function StickyCta() {
   return (
     <div className="sticky-cta" role="navigation" aria-label="Quick contact">
       <a href={telLink} aria-label={`Call ${site.phoneDisplay}`}>
-        Call
+        Call {site.phoneDisplay}
       </a>
       <a
-        href={whatsappLink()}
+        href={whatsappLink("Hi, I'd like to know more about Invisalign treatment.", site.whatsappSecondary)}
         target="_blank"
         rel="noopener"
-        aria-label="Chat on WhatsApp"
+        aria-label={`WhatsApp us ${site.whatsappSecondaryDisplay}`}
       >
-        WhatsApp
-      </a>
-      <a className="is-primary" href="#book">
-        Book consultation
+        WhatsApp us {site.whatsappSecondaryDisplay}
       </a>
     </div>
   );

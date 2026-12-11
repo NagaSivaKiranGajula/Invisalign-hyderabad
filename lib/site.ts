@@ -31,10 +31,12 @@ export const site = {
     ],
   },
 
-  // CONFIRM: primary number that should ring for Invisalign enquiries
-  phone: '+919441555666',
-  phoneDisplay: '9441 555 666',
-  whatsapp: '919441555666',
+  phone: '+919000321822',
+  phoneDisplay: '90003 21822',
+  whatsapp: '919000321822',
+  whatsappDisplay: '+91 90003 21822',
+  whatsappSecondary: '916262858524',
+  whatsappSecondaryDisplay: '+91 62628 58524',
   email: 'info@invisalignhyderabadcenter.com', // CONFIRM
 
   hours: 'Monday to Sunday, 10:00 AM – 8:00 PM',
@@ -44,16 +46,16 @@ export const site = {
       name: 'KPHB Colony, Kukatpally',
       label: 'Invisalign Center — KPHB',
       address: '15-24-164, KPHB Colony Road No 1, Hyderabad, Telangana',
-      phone: '+919441555666',
-      phoneDisplay: '9441 555 666',
+      phone: '+919000321822',
+      phoneDisplay: '90003 21822',
       mapQuery: 'KPHB Colony Road No 1, Hyderabad, Telangana',
     },
     {
       name: 'Jubilee Hills',
       label: 'Invisalign Center — Jubilee Hills',
       address: '#36, Jubilee Hills Road, Hyderabad, Telangana',
-      phone: '+919297971717',
-      phoneDisplay: '92979 71717',
+      phone: '+919000321822',
+      phoneDisplay: '90003 21822',
       mapQuery: 'Jubilee Hills Road No 36, Hyderabad, Telangana',
     },
     {
@@ -61,8 +63,8 @@ export const site = {
       label: 'Invisalign Center — Banjara Hills',
       address:
         '8-2-120/112, P/1, Park View Estate Building, Road No 2, Banjara Hills, Hyderabad, Telangana',
-      phone: '+919441555666',
-      phoneDisplay: '9441 555 666',
+      phone: '+919000321822',
+      phoneDisplay: '90003 21822',
       mapQuery: 'Park View Estate, Road No 2, Banjara Hills, Hyderabad, Telangana',
     },
   ],
@@ -113,7 +115,8 @@ export const site = {
 
 export const whatsappLink = (
   message = "Hi, I'd like to know more about Invisalign treatment at your Hyderabad centre.",
-) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;
+  whatsappNumber: string = site.whatsapp,
+) => `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 
 export const telLink = `tel:${site.phone}`;
 

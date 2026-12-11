@@ -65,16 +65,35 @@ export default function Footer() {
                     {clinic.address}
                   </span>
                   <br />
-                  <a href={`tel:${clinic.phone}`}>{clinic.phoneDisplay}</a>{' '}
                   <a href={mapLink(clinic.mapQuery)} target="_blank" rel="noopener">
                     Map
                   </a>
                 </li>
               ))}
             </ul>
+            <p className="small" style={{ color: '#d9e6e5', marginTop: 18, marginBottom: 6 }}>
+              <strong>Call or WhatsApp us:</strong>{' '}
+              <a
+                href={whatsappLink()}
+                target="_blank"
+                rel="noopener"
+              >
+                {site.whatsappDisplay}
+              </a>
+            </p>
+            <p className="small" style={{ color: '#d9e6e5', marginBottom: 6 }}>
+              <strong>Call or WhatsApp us:</strong>{' '}
+              <a
+                href={whatsappLink("Hi, I'd like to know more about Invisalign treatment.", site.whatsappSecondary)}
+                target="_blank"
+                rel="noopener"
+              >
+                {site.whatsappSecondaryDisplay}
+              </a>
+            </p>
             <div className="btn-row" style={{ marginTop: 14 }}>
               <a className="btn btn--light btn--sm" href={telLink}>
-                Call now
+                Call {site.phoneDisplay}
               </a>
               <a
                 className="btn btn--wa btn--sm"
@@ -82,7 +101,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener"
               >
-                WhatsApp
+                WhatsApp us
               </a>
             </div>
           </div>

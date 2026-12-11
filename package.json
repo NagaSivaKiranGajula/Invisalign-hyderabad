@@ -7,7 +7,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "build:static": "STATIC_EXPORT=true next build",
+    "build:static": "node scripts/build-static.mjs",
+    "build:dist": "npm run build:static && node scripts/export-dist.mjs",
     "lint": "next lint"
   },
   "engines": {

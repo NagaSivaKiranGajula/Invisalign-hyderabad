@@ -78,7 +78,7 @@ export default function Header() {
           ))}
           <a href="#book">Book consultation</a>
           <a href={whatsappLink()} target="_blank" rel="noopener">
-            WhatsApp {site.phoneDisplay}
+            WhatsApp {site.whatsappDisplay}
           </a>
         </div>
       )}
